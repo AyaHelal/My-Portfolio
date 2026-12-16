@@ -11,6 +11,12 @@
     }
 
     @defer (on viewport) {
+    <app-experience-section />
+    } @placeholder {
+    <div class="min-h-[400px]"></div>
+    }
+
+    @defer (on viewport) {
     <app-projects-section />
     } @placeholder {
     <div class="min-h-[600px]"></div>

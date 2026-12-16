@@ -1,0 +1,60 @@
+<section id="experience" appAnimateOnScroll
+    class="mx-auto max-w-360 border-t border-border-accent px-[clamp(22px,5vw,74px)] py-[clamp(85px,10vw,145px)] max-[600px]:py-18.5">
+    <div
+        class="mb-17.5 flex items-end gap-6 max-[600px]:mb-12 max-[600px]:flex-wrap max-[600px]:items-start max-[600px]:gap-3.5">
+        <div>
+            <p class="m-0 font-mono text-[10px] leading-[1.4] tracking-[0.12em] text-muted uppercase">
+                04 / Experience
+            </p>
+            <h2
+                class="mt-7 mb-0 font-display text-[clamp(40px,5vw,75px)] font-medium tracking-[-0.085em] leading-[0.95] text-cream max-[600px]:text-[clamp(42px,13vw,64px)]">
+                Where I've<br /><em class="not-italic text-lime">made impact.</em>
+            </h2>
+        </div>
+        <p class="m-0 ml-auto text-xs leading-[1.6] text-text-detail max-[600px]:ml-0 max-[600px]:w-full">
+            Turning thoughtful designs<br />into polished storefronts.
+        </p>
+    </div>
+
+    <div class="border-t border-line-soft">
+        @for (experience of experiences; track experience.company; let index = $index) {
+        <article
+            class="grid grid-cols-[0.28fr_0.72fr] gap-10 border-b border-line-soft py-10 max-[900px]:grid-cols-[0.32fr_0.68fr] max-[600px]:grid-cols-1 max-[600px]:gap-7 max-[600px]:py-8">
+            <div class="flex flex-col justify-between">
+                <div class="flex items-center gap-3">
+                    <span class="grid size-12 place-items-center rounded-full border border-lime text-lime">
+                        <svg lucideBriefcaseBusiness [size]="20"></svg>
+                    </span>
+                    <span class="font-mono text-[9px] tracking-[0.12em] text-muted-2 uppercase">
+                        0{{ index + 1 }} / Current
+                    </span>
+                </div>
+                <p class="mb-0 mt-8 flex items-center gap-2 font-mono text-[9px] leading-[1.5] text-text-detail uppercase max-[600px]:mt-5">
+                    <svg lucideMapPin [size]="14"></svg>
+                    Cairo, Egypt · Hybrid
+                </p>
+            </div>
+
+            <div>
+                <p class="m-0 mb-3 font-mono text-[10px] tracking-[0.08em] text-lime">
+                    {{ experience.period }}
+                </p>
+                <h3
+                    class="m-0 font-display text-[clamp(28px,3vw,42px)] font-medium tracking-[-0.06em] text-cream">
+                    {{ experience.role }}
+                    <span class="text-muted">— {{ experience.company }}</span>
+                </h3>
+
+                <ul class="mt-7.5 grid gap-4 pl-0">
+                    @for (responsibility of experience.responsibilities; track responsibility) {
+                    <li class="flex items-start gap-3.5 text-[15px] leading-[1.65] text-text-body">
+                        <span class="mt-2 size-1.5 shrink-0 rounded-full bg-lime"></span>
+                        <span>{{ responsibility }}</span>
+                    </li>
+                    }
+                </ul>
+            </div>
+        </article>
+        }
+    </div>
+</section>

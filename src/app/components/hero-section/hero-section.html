@@ -12,13 +12,15 @@
             Hi, I'm<br /><span class="text-lime">{{ personal.name }}</span><b class="font-normal text-lime">—</b>
         </h1>
 
-        <div class="mb-7.75 flex items-center gap-5.25 max-[600px]:flex-col max-[600px]:items-start max-[600px]:gap-2">
-            <p class="m-0 font-display whitespace-nowrap text-[clamp(20px,2vw,28px)] font-medium tracking-tighter text-cream max-[600px]:whitespace-normal">
+        <p class="mb-3 font-mono text-[10px] leading-[1.7] tracking-wider text-muted-2">
+            {{ personal.stackLine }}
+        </p>
+
+        <div class="mb-7.75 max-[600px]:mb-6">
+            <p
+                class="m-0 font-display text-[clamp(20px,2vw,28px)] font-medium tracking-tighter text-cream max-[600px]:whitespace-normal">
                 {{ personal.role }}
             </p>
-            <span class="font-mono text-[10px] tracking-wider text-muted-2">{{
-                personal.stackLine
-                }}</span>
         </div>
 
         <p class="m-0 max-w-110 text-base leading-[1.7] text-muted max-[600px]:text-[15px]">

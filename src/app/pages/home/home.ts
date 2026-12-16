@@ -8,6 +8,7 @@ import { SiteFooter } from '../../components/site-footer/site-footer';
 import { SiteHeader } from '../../components/site-header/site-header';
 import { SkillsSection } from '../../components/skills-section/skills-section';
 import { BackToTop } from '../../components/back-to-top/back-to-top';
+import { ExperienceSection } from '../../components/experience-section/experience-section';
 
 @Component({
   selector: 'app-home',
@@ -17,6 +18,7 @@ import { BackToTop } from '../../components/back-to-top/back-to-top';
     AboutSection,
     SkillsSection,
     ProjectsSection,
+    ExperienceSection,
     LearningSection,
     ContactSection,
     SiteFooter,
